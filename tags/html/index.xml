@@ -2,17 +2,17 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Html on Jelly</title>
-    <link>https://example.org/tags/html/</link>
+    <link>jurnoy.github.io/tags/html/</link>
     <description>Recent content in Html on Jelly</description>
     <generator>Hugo</generator>
     <language>en-us</language>
     <lastBuildDate>Thu, 24 Dec 2026 03:07:01 -0500</lastBuildDate>
-    <atom:link href="https://example.org/tags/html/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="jurnoy.github.io/tags/html/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>First</title>
-      <link>https://example.org/posts/first/</link>
+      <link>jurnoy.github.io/posts/first/</link>
       <pubDate>Thu, 24 Dec 2026 03:07:01 -0500</pubDate>
-      <guid>https://example.org/posts/first/</guid>
+      <guid>jurnoy.github.io/posts/first/</guid>
       <description>&lt;h1 id=&#34;introduction-to-me&#34;&gt;Introduction to me&lt;/h1&gt;
 &lt;p&gt;I am Jelly. I am a human not AI so don&amp;rsquo;t be mad. I hate AI&amp;rsquo;s and love human. Go away&lt;/p&gt;
 &lt;h2 id=&#34;this-is-second-header&#34;&gt;This is second header&lt;/h2&gt;

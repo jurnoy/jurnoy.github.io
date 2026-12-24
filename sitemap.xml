@@ -2,33 +2,33 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://example.org/</loc>
+    <loc>jurnoy.github.io/</loc>
     <lastmod>2026-12-24T03:11:00-05:00</lastmod>
   </url><url>
-    <loc>https://example.org/posts/</loc>
+    <loc>jurnoy.github.io/posts/</loc>
     <lastmod>2026-12-24T03:11:00-05:00</lastmod>
   </url><url>
-    <loc>https://example.org/posts/second/</loc>
+    <loc>jurnoy.github.io/posts/second/</loc>
     <lastmod>2026-12-24T03:11:00-05:00</lastmod>
   </url><url>
-    <loc>https://example.org/categories/</loc>
+    <loc>jurnoy.github.io/categories/</loc>
     <lastmod>2026-12-24T03:07:01-05:00</lastmod>
   </url><url>
-    <loc>https://example.org/tags/css/</loc>
+    <loc>jurnoy.github.io/tags/css/</loc>
     <lastmod>2026-12-24T03:07:01-05:00</lastmod>
   </url><url>
-    <loc>https://example.org/posts/first/</loc>
+    <loc>jurnoy.github.io/posts/first/</loc>
     <lastmod>2026-12-24T03:07:01-05:00</lastmod>
   </url><url>
-    <loc>https://example.org/tags/html/</loc>
+    <loc>jurnoy.github.io/tags/html/</loc>
     <lastmod>2026-12-24T03:07:01-05:00</lastmod>
   </url><url>
-    <loc>https://example.org/tags/</loc>
+    <loc>jurnoy.github.io/tags/</loc>
     <lastmod>2026-12-24T03:07:01-05:00</lastmod>
   </url><url>
-    <loc>https://example.org/categories/tech/</loc>
+    <loc>jurnoy.github.io/categories/tech/</loc>
     <lastmod>2026-12-24T03:07:01-05:00</lastmod>
   </url><url>
-    <loc>https://example.org/archives/</loc>
+    <loc>jurnoy.github.io/archives/</loc>
   </url>
 </urlset>
