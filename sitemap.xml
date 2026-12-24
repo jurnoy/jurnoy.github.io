@@ -2,32 +2,29 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://jurnoy.github.io/categories/</loc>
+    <lastmod>2026-12-24T05:11:58-05:00</lastmod>
+  </url><url>
+    <loc>https://jurnoy.github.io/tags/experience/</loc>
+    <lastmod>2026-12-24T05:11:58-05:00</lastmod>
+  </url><url>
+    <loc>https://jurnoy.github.io/posts/first_init/</loc>
+    <lastmod>2026-12-24T05:11:58-05:00</lastmod>
+  </url><url>
+    <loc>https://jurnoy.github.io/tags/hugo/</loc>
+    <lastmod>2026-12-24T05:11:58-05:00</lastmod>
+  </url><url>
     <loc>https://jurnoy.github.io/</loc>
-    <lastmod>2026-12-24T03:11:00-05:00</lastmod>
+    <lastmod>2026-12-24T05:11:58-05:00</lastmod>
   </url><url>
     <loc>https://jurnoy.github.io/posts/</loc>
-    <lastmod>2026-12-24T03:11:00-05:00</lastmod>
-  </url><url>
-    <loc>https://jurnoy.github.io/posts/second/</loc>
-    <lastmod>2026-12-24T03:11:00-05:00</lastmod>
-  </url><url>
-    <loc>https://jurnoy.github.io/categories/</loc>
-    <lastmod>2026-12-24T03:07:01-05:00</lastmod>
-  </url><url>
-    <loc>https://jurnoy.github.io/tags/css/</loc>
-    <lastmod>2026-12-24T03:07:01-05:00</lastmod>
-  </url><url>
-    <loc>https://jurnoy.github.io/posts/first/</loc>
-    <lastmod>2026-12-24T03:07:01-05:00</lastmod>
-  </url><url>
-    <loc>https://jurnoy.github.io/tags/html/</loc>
-    <lastmod>2026-12-24T03:07:01-05:00</lastmod>
+    <lastmod>2026-12-24T05:11:58-05:00</lastmod>
   </url><url>
     <loc>https://jurnoy.github.io/tags/</loc>
-    <lastmod>2026-12-24T03:07:01-05:00</lastmod>
+    <lastmod>2026-12-24T05:11:58-05:00</lastmod>
   </url><url>
     <loc>https://jurnoy.github.io/categories/tech/</loc>
-    <lastmod>2026-12-24T03:07:01-05:00</lastmod>
+    <lastmod>2026-12-24T05:11:58-05:00</lastmod>
   </url><url>
     <loc>https://jurnoy.github.io/archives/</loc>
   </url>
